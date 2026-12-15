@@ -6,11 +6,13 @@ I also run Coastal RI Tech Help in Narragansett and I’m finishing my cybersecu
 
 [Portfolio](https://duncan.coastalritechhelp.com/) · [LinkedIn](https://www.linkedin.com/in/duncanberghorn/)
 
+**[Try the inventory comparison](https://duncan.coastalritechhelp.com/#inventory)** · See why a computer on both lists can still need a second look.
+
 ## Two projects inspired by my day-to-day work
 
 **[Windows inventory check](https://github.com/DuncanBerghorn/windows-inventory-check)** · PowerShell
 
-During my internship, I compared Active Directory records with an inventory spreadsheet. The case I like in this demo is a computer that shows up on both lists. It looks like a match until you notice the duplicate entry.
+During my internship, I compared Active Directory records with an inventory spreadsheet. My script compares names after cleaning up capitalization and spacing, then flags duplicate entries and computers missing from either list.
 
 **[Appointment conflict checker](https://github.com/DuncanBerghorn/appointment-conflict-checker)** · Python
 
@@ -19,6 +21,8 @@ I handle scheduling for my own tech support business. This example catches a 15-
 Both demos run offline with fictional data. I keep employer and client records out of these repositories.
 
 ## What I checked in the lab
+
+In my [Windows Server lab](https://duncan.coastalritechhelp.com/#ad-lab), I verified three practice accounts, checked group membership and confirmed DNS service discovery. I checked Group Policy and followed Windows events through to Wazuh.
 
 - **[Windows events in Wazuh](https://github.com/DuncanBerghorn/wazuh-event-timeline)** — Two alerts landed 560 milliseconds apart. I traced each one to its Windows event and wrote a Python example to reproduce the timing.
 - **[Cisco routing and access control](https://github.com/DuncanBerghorn/cisco-network-lab)** — A ping timed out. I checked the router’s deny counter before and after a repeat test to see whether the rule was responsible.
