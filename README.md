@@ -14,6 +14,7 @@ I built a desktop app to keep the original scan, the work I did and the retest t
 
 | Question | How I checked it |
 | --- | --- |
+| [Why did a lockout follow a successful sign-in?](https://github.com/DuncanBerghorn/windows-security-event-review) | I built a Python tool to reconstruct a fictional case across midnight. After removing a duplicate, I found failures from two origins. The source of the lockout still needed confirmation. |
 | [Were two Wazuh alerts related?](https://github.com/DuncanBerghorn/wazuh-event-timeline) | I matched the Windows events to Wazuh rules and reproduced the 560 ms interval in Python. Timing alone left the relationship unresolved. |
 | [Did centralized access recover?](https://github.com/DuncanBerghorn/freeradius-recovery-lab) | I opened fresh sessions on a router and switch after restoring FreeRADIUS on Ubuntu, then checked the account and privileges separately. |
 | [Why did the outside ping fail?](https://github.com/DuncanBerghorn/cisco-network-lab) | I repeated the test in Packet Tracer and watched the same deny counter move from one to two. |
